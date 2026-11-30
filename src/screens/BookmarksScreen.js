@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, SafeAreaView, ScrollView, TouchableOpacity, Ima
 import { COLORS, SIZES, FONTS } from '../constants/theme';
 import Icon from '../components/Icon';
 
-const BookmarksScreen = () => {
+const BookmarksScreen = ({ navigation }) => {
   const bookmarks = [
     {
       id: 1,
@@ -24,7 +24,7 @@ const BookmarksScreen = () => {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
-        <TouchableOpacity><Icon name="arrow_back" /></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()}><Icon name="arrow_back" /></TouchableOpacity>
         <Text style={styles.headerTitle}>My Bookmarks</Text>
         <TouchableOpacity><Icon name="sort" /></TouchableOpacity>
       </View>

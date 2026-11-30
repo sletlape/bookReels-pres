@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, SafeAreaView, ScrollView, TouchableOpacity, Ima
 import { COLORS, SIZES, FONTS } from '../constants/theme';
 import Icon from '../components/Icon';
 
-const CommentsScreen = () => {
+const CommentsScreen = ({ navigation }) => {
   const comments = [
     {
       id: 1,
@@ -34,7 +34,7 @@ const CommentsScreen = () => {
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
         <View style={styles.headerLeft}>
-          <TouchableOpacity><Icon name="arrow_back" /></TouchableOpacity>
+          <TouchableOpacity onPress={() => navigation.goBack()}><Icon name="arrow_back" /></TouchableOpacity>
           <Text style={styles.headerTitle}>Discussion</Text>
         </View>
         <TouchableOpacity><Icon name="share" /></TouchableOpacity>

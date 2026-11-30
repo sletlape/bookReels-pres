@@ -4,7 +4,7 @@ import { COLORS, SIZES, FONTS } from '../constants/theme';
 import Header from '../components/Header';
 import Icon from '../components/Icon';
 
-const ReadScreen = () => {
+const ReadScreen = ({ navigation }) => {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
@@ -58,13 +58,13 @@ const ReadScreen = () => {
                 <Text style={styles.interactionCount}>1.2k</Text>
               </View>
               <View style={styles.interactionItem}>
-                <TouchableOpacity style={styles.circleButton}>
+                <TouchableOpacity style={styles.circleButton} onPress={() => navigation.navigate('Comments')}>
                   <Icon name="chat_bubble" size={24} />
                 </TouchableOpacity>
                 <Text style={styles.interactionCount}>243</Text>
               </View>
               <View style={styles.interactionItem}>
-                <TouchableOpacity style={styles.circleButton}>
+                <TouchableOpacity style={styles.circleButton} onPress={() => navigation.navigate('Bookmarks')}>
                   <Icon name="bookmark" size={24} />
                 </TouchableOpacity>
                 <Text style={styles.interactionCount}>87</Text>
@@ -74,10 +74,10 @@ const ReadScreen = () => {
         </View>
       </ScrollView>
 
-      <View style={styles.swipeIndicator}>
+      <TouchableOpacity style={styles.swipeIndicator} onPress={() => navigation.navigate('Quiz')}>
         <Icon name="keyboard_double_arrow_up" size={24} color={COLORS.text.secondaryDark} />
         <Text style={styles.swipeText}>Swipe Up</Text>
-      </View>
+      </TouchableOpacity>
     </SafeAreaView>
   );
 };

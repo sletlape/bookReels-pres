@@ -4,7 +4,7 @@ import { COLORS, SIZES, FONTS } from '../constants/theme';
 import Icon from '../components/Icon';
 import CustomButton from '../components/CustomButton';
 
-const QuizScreen = () => {
+const QuizScreen = ({ navigation }) => {
   const options = [
     "Mechanical Engineer",
     "Botanist",
@@ -15,7 +15,7 @@ const QuizScreen = () => {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
-        <TouchableOpacity><Icon name="arrow_back" /></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()}><Icon name="arrow_back" /></TouchableOpacity>
         <View style={styles.headerTitle}>
           <Text style={styles.bookTitle}>THE MARTIAN</Text>
           <Text style={styles.chapterTitle}>Chapter 3 Quiz</Text>
@@ -53,8 +53,8 @@ const QuizScreen = () => {
         </View>
 
         <View style={styles.actions}>
-          <CustomButton title="Submit Answer" onPress={() => {}} />
-          <TouchableOpacity style={styles.skipBtn}>
+          <CustomButton title="Submit Answer" onPress={() => navigation.replace('QuizResults')} />
+          <TouchableOpacity style={styles.skipBtn} onPress={() => navigation.goBack()}>
             <Text style={styles.skipText}>Skip for now</Text>
           </TouchableOpacity>
         </View>

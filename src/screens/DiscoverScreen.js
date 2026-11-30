@@ -4,7 +4,7 @@ import { COLORS, SIZES, FONTS } from '../constants/theme';
 import Icon from '../components/Icon';
 import CustomButton from '../components/CustomButton';
 
-const DiscoverScreen = () => {
+const DiscoverScreen = ({ navigation }) => {
   return (
     <View style={styles.container}>
       <ImageBackground
@@ -36,7 +36,7 @@ const DiscoverScreen = () => {
               <Text style={styles.author}>By Matt Haig</Text>
             </View>
             <View style={styles.actions}>
-              <CustomButton title="Start Reading" onPress={() => {}} />
+              <CustomButton title="Start Reading" onPress={() => navigation.navigate('Read')} />
               <TouchableOpacity style={styles.detailsBtn}>
                 <Icon name="info" size={20} color="rgba(255,255,255,0.8)" />
                 <Text style={styles.detailsText}>View Details</Text>

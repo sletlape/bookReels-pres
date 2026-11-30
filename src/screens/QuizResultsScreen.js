@@ -4,11 +4,11 @@ import { COLORS, SIZES, FONTS } from '../constants/theme';
 import Icon from '../components/Icon';
 import CustomButton from '../components/CustomButton';
 
-const QuizResultsScreen = () => {
+const QuizResultsScreen = ({ navigation }) => {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
-        <TouchableOpacity><Icon name="close" /></TouchableOpacity>
+        <TouchableOpacity onPress={() => navigation.goBack()}><Icon name="close" /></TouchableOpacity>
         <Text style={styles.headerTitle}>Quiz Results</Text>
         <TouchableOpacity><Icon name="share" /></TouchableOpacity>
       </View>
@@ -71,8 +71,8 @@ const QuizResultsScreen = () => {
         </View>
 
         <View style={styles.actions}>
-          <CustomButton title="Continue Reading" onPress={() => {}} />
-          <CustomButton title="Retake Quiz" variant="outline" onPress={() => {}} />
+          <CustomButton title="Continue Reading" onPress={() => navigation.goBack()} />
+          <CustomButton title="Retake Quiz" variant="outline" onPress={() => navigation.replace('Quiz')} />
         </View>
       </ScrollView>
     </SafeAreaView>
