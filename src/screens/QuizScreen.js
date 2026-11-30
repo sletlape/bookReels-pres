@@ -40,8 +40,8 @@ const QuizScreen = () => {
 
         <View style={styles.optionsList}>
           {options.map((option, index) => (
-            <TouchableOpacity
-              key={index}
+            <TouchableOpacity 
+              key={index} 
               style={[styles.optionCard, index === 0 && styles.selectedOption]}
             >
               <View style={[styles.radio, index === 0 && styles.radioSelected]} />

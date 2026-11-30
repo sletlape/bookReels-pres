@@ -52,7 +52,7 @@ const CommentsScreen = () => {
              </TouchableOpacity>
           </View>
           <View style={styles.bookCover}>
-             <Image
+             <Image 
                 source={{ uri: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCn32i0ZpsmvEcxSVy-qW5wF30RTC68Na5tWlh8D-2TtFbRH6OxYI1Vw6Qrw19JAUTbHQkRIq51OF7BRaA_gark6LgWLYGFiJccbLlIobmDKec9ByZkNiSi4rmM_9Cj2gaTC7qhccbJRIxPptUSUm0j5F14nQXLl56Fab17B5fpDCONLsqKCS-aHpYSEf_uGPDrcpCyfT9hNJWZj-f-pfP6W6CGXupoQ6hJRNkLAvfF_3stpF-sH7UZGS_932aQhpex2LFEhOkJcuxi' }}
                 style={styles.image}
              />
@@ -111,9 +111,9 @@ const CommentsScreen = () => {
       <View style={styles.inputBar}>
          <View style={styles.userAvatar} />
          <View style={styles.inputContainer}>
-           <TextInput
-              style={styles.input}
-              placeholder="Share your thoughts..."
+           <TextInput 
+              style={styles.input} 
+              placeholder="Share your thoughts..." 
               placeholderTextColor={COLORS.text.secondaryDark}
            />
            <TouchableOpacity style={styles.sendBtn}>

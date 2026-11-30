@@ -30,18 +30,18 @@ const LibraryScreen = () => {
       <ScrollView showsVerticalScrollIndicator={false}>
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>Trending Now</Text>
-          <FlatList
+          <FlatList 
             horizontal
             data={trendingBooks}
             keyExtractor={item => item.id}
             showsHorizontalScrollIndicator={false}
             renderItem={({ item }) => (
               <View style={{ marginRight: SIZES.medium }}>
-                <BookCard
-                  title={item.title}
-                  author={item.author}
-                  coverUrl={item.cover}
-                  variant="trending"
+                <BookCard 
+                  title={item.title} 
+                  author={item.author} 
+                  coverUrl={item.cover} 
+                  variant="trending" 
                 />
               </View>
             )}
@@ -54,11 +54,11 @@ const LibraryScreen = () => {
           <View style={styles.grid}>
              {recentlyAdded.map(item => (
                <View key={item.id} style={styles.gridItem}>
-                 <BookCard
-                   title={item.title}
-                   author={item.author}
-                   coverUrl={item.cover}
-                   variant="library"
+                 <BookCard 
+                   title={item.title} 
+                   author={item.author} 
+                   coverUrl={item.cover} 
+                   variant="library" 
                  />
                </View>
              ))}

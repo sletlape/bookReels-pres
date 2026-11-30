@@ -9,7 +9,7 @@ const ReadScreen = () => {
     <SafeAreaView style={styles.container}>
       <View style={styles.header}>
         <View style={styles.profilePic}>
-          <Image
+          <Image 
             source={{ uri: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBcZqJeju-jpV1b7jEr7LkmFI7bPvA_mFjQmQtQjKBu2ZGTHImnbGeq0-nElp1xoozxkfXvyiYIvuPLQdruZ1uJIRJnVjv5UHSuKT0fpwi9knNwn2RFBaxEl7NyJ0wUYyxeq5ASmjlek4DI5NVWWFIdzoyiY5OlDaX7Su3LvrkmZAkX5YSq0uAVuKFyC1ti84gLjm23i900Mat-cVfZeCM4Z_D2-8NmqAsEphkerB0pHOsV9JOvCb1tpr_ImJr2WiE_MMT0ZpEoyMAJ' }}
             style={styles.image}
           />
@@ -49,7 +49,7 @@ const ReadScreen = () => {
               That's my considered opinion. Fucked.{'\n\n'}
               Six days into what should be a thirty-one-sol mission, and I'm stranded. I'm the only human being on the entire planet. My crewmates escaped the MAV and are on their way back to Hermes. I have no way of contacting them or Earth. Everyone thinks I'm dead. I'm in a Hab designed to last thirty-one days.
             </Text>
-
+            
             <View style={styles.interactionBar}>
               <View style={styles.interactionItem}>
                 <TouchableOpacity style={styles.circleButton}>

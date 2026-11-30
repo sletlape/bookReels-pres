@@ -22,18 +22,18 @@ const ProfileScreen = () => {
       <ScrollView showsVerticalScrollIndicator={false}>
         <View style={styles.profileHeader}>
           <View style={styles.avatarContainer}>
-             <Image
+             <Image 
                 source={{ uri: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBz1HrGpAN8RASahJ8-EJ-FXiqMicQJO-i-Qji_OXa8SLilK6KShsZV35s7l5Tvg1sBDxVIZDvhKfQ0Zy-zP87XLssevwwV8ZOw-tddNWg50icAJewl6sRGLZX55P3d9NvvlxqZ44mmqDKVvnp0a9nH4TsSdU_tpD1NLeGxy1fEQENsWXcFI81zqBZ6ub1828q33EotIro-5SWMrkw3FDbeQFeCFP9i7wqie_aBiBecECPBea4gNiTxNbaZ1ds1dms9ivJ5LMKJOoPv' }}
                 style={styles.avatar}
              />
           </View>
           <Text style={styles.userName}>AlexReader</Text>
           <Text style={styles.handle}>@alex_reader</Text>
-          <CustomButton
-             title="Edit Profile"
-             variant="outline"
-             style={styles.editBtn}
-             textStyle={styles.editBtnText}
+          <CustomButton 
+             title="Edit Profile" 
+             variant="outline" 
+             style={styles.editBtn} 
+             textStyle={styles.editBtnText} 
           />
         </View>
 

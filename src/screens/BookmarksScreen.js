@@ -32,9 +32,9 @@ const BookmarksScreen = () => {
       <View style={styles.searchContainer}>
         <View style={styles.searchBar}>
           <Icon name="search" color={COLORS.text.secondaryDark} />
-          <TextInput
-            style={styles.searchInput}
-            placeholder="Search my bookmarks..."
+          <TextInput 
+            style={styles.searchInput} 
+            placeholder="Search my bookmarks..." 
             placeholderTextColor={COLORS.text.secondaryDark}
           />
         </View>

@@ -26,17 +26,17 @@ const WelcomeScreen = ({ navigation }) => {
         </View>
 
         <View style={styles.actions}>
-          <CustomButton
-            title="Create Account"
-            onPress={() => navigation.navigate('MainTabs')}
+          <CustomButton 
+            title="Create Account" 
+            onPress={() => navigation.navigate('MainTabs')} 
             style={{ backgroundColor: COLORS.accent }}
           />
-          <CustomButton
-            title="Log In"
-            variant="outline"
-            onPress={() => navigation.navigate('MainTabs')}
+          <CustomButton 
+            title="Log In" 
+            variant="outline" 
+            onPress={() => navigation.navigate('MainTabs')} 
           />
-
+          
           <View style={styles.divider}>
             <View style={styles.line} />
             <Text style={styles.dividerText}>Or continue with</Text>

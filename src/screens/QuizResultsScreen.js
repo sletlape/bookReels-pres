@@ -19,14 +19,14 @@ const QuizResultsScreen = () => {
             <Icon name="workspace_premium" color={COLORS.primary} size={40} />
           </View>
           <Text style={styles.title}>Quiz Complete!</Text>
-
+          
           <View style={styles.progressCircle}>
              <View style={styles.progressInner}>
                <Text style={styles.scoreText}>8/10</Text>
                <Text style={styles.scoreLabel}>Correct</Text>
              </View>
           </View>
-
+          
           <Text style={styles.levelText}>Master Reader Level</Text>
         </View>
 
